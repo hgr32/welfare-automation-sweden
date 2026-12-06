@@ -1,0 +1,29 @@
+# Local R session and RStudio files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+
+# Sensitive or unreleased research files
+/data/raw/
+/data/derived/
+/data/private/
+/data/intermediate/
+/private/
+/local/
+/results/
+/output/
+/.env
+.env.*
+!.env.example
+*.rds
+*.RDS
+*.rda
+*.sav
+*.dta
+*.parquet
+
+# Local / system files
+.DS_Store
+Thumbs.db
