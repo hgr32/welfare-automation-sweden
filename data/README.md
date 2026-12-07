@@ -1,23 +1,13 @@
-# Data and source documentation
+# Data sources
 
-This document identifies the principal source families used in the MSc thesis underlying this repository. It is an overview, **not a complete replication manifest**; no data are distributed here.
+The scripts use municipality-level inputs from Socialstyrelsen, Statistics Sweden (SCB), and the E-hälsa surveys.
 
-| Source family | Role in the research |
-|---|---|
-| Socialstyrelsen (Swedish National Board of Health and Welfare) | Municipal social assistance statistics, including recipient and household counts |
-| Statistics Sweden (SCB) | Municipal population statistics used to construct comparable rates; labour-market measures and other contextual series as applicable |
-| Municipal e-health and digitalisation survey material, including E-hälsa | Indicators for the adoption of automated case handling |
-| Public municipal documents | Documentation of selected early adopters and adoption timing |
+Place the following inputs in `data/raw/`:
 
-## Unit of observation and construction
+- `population_municipality_total_2012_2024.xlsx` — SCB population by municipality, sex and year.
+- `Antal_bistandsmottagare_inklusive_barn_0-65plus.xlsx` — Socialstyrelsen recipient counts.
+- `2012-2024.xlsx` — registered unemployment from SCB STATIV. Check the workbook's update-date metadata against the 2024 column.
+- `adm_adoption_cohorts.csv` — municipality code and provisional first observed adoption year. A blank year means no recorded adoption by 2024.
+- `household_totals_2012_2024.csv` — optional verified municipality-year household totals.
 
-- The research links municipality-level records across years, with coverage from 2012 to 2024.
-- Social assistance rates are expressed as recipients per 1,000 residents.
-- Adoption measures distinguish municipalities by the timing of the documented introduction of automated case handling.
-- A reproducible release would document all crosswalks, codebooks, acquisition dates, file versions, treatment-coding rules, and missing-data decisions, and provide source-specific access instructions.
-
-## Availability and responsible use
-
-Original and derived research datasets are not included. Access and redistribution conditions may differ between source families or file versions. Check the applicable terms before downloading, processing or distributing any material. Do not place restricted data, credentials or personal information in this repository.
-
-The final source manifest, archived inputs, full variable dictionary and executable data-construction scripts are not yet released.
+Input datasets and analysis outputs are not distributed in this repository.
